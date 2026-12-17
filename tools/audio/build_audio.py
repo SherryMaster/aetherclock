@@ -906,12 +906,26 @@ def measure_lufs(path):
     return float(m[-1])
 
 
-def master_sfx(raw, out, target_lufs, ceiling_db):
+def measure_peak(path):
+    r = subprocess.run([
+        "ffmpeg", "-hide_banner", "-nostats", "-i", str(path),
+        "-af", "volumedetect", "-f", "null", "-",
+    ], capture_output=True, text=True)
+    m = re.search(r"max_volume:\s*(-?[\d.]+) dB", r.stderr)
+    return float(m.group(1)) if m else None
+
+
+def master_sfx(raw, out, target_lufs, ceiling_db, peak_target=-6.0):
     out.parent.mkdir(parents=True, exist_ok=True)
     lufs = measure_lufs(raw)
     gain = 0.0
-    if lufs is not None and lufs > -69.0:
+    if lufs is not None and lufs > -60.0:
         gain = target_lufs - lufs
+    else:
+        # Very short one-shots fall below the EBU R128 gate: normalise by peak.
+        peak = measure_peak(raw)
+        if peak is not None:
+            gain = peak_target - peak
     gain = max(-30.0, min(36.0, gain))
     lim = db_lin(ceiling_db)
     af = f"volume={gain:.2f}dB,alimiter=limit={lim:.4f}:attack=4:release=60:level=disabled"
@@ -980,7 +994,8 @@ def main():
         if (not only or name in only or "sfx" in only) and (not keep or name in keep or "sfx" in keep):
             jobs.append(fn())
     for name, fn in MUSIC_BUILDERS.items():
-        if (not only or name in only or "music" in only) and (not keep or name in keep or "music" in keep):
+        stem = "music_" + name
+        if (not only or name in only or stem in only or "music" in only) and (not keep or name in keep or stem in keep or "music" in keep):
             jobs.append(fn())
 
     if not args.skip_build:
@@ -1003,13 +1018,14 @@ def main():
         if not raw.exists():
             print(f"  !! no raw render for {job.stem}, skipping master")
             continue
-        if job.name in SFX_BUILDERS:
-            target, ceil = SFX_MASTER.get(job.name, (-17.0, -1.5))
-            gain, lufs = master_sfx(raw, SFX_OUT / f"{job.name}.wav", target, ceil)
-            print(f"[sfx] {job.name}: {lufs} LUFS -> gain {gain:+.1f} dB -> {SFX_OUT / (job.name + '.wav')}")
-        else:
+        if job.stem.startswith("music_"):
             lufs, gain = master_music(raw, job.loop_len, 2.4, MUSIC_OUT / f"{job.name}.ogg")
             print(f"[music] {job.name}: {lufs} LUFS -> gain {gain:+.1f} dB, loop {job.loop_len:.3f}s -> {MUSIC_OUT / (job.name + '.ogg')}")
+        else:
+            target, ceil = SFX_MASTER.get(job.name, (-17.0, -1.5))
+            peak = {"click": -10.0, "tab": -9.0, "toggle": -8.0}.get(job.name, -6.0)
+            gain, lufs = master_sfx(raw, SFX_OUT / f"{job.name}.wav", target, ceil, peak)
+            print(f"[sfx] {job.name}: {lufs} LUFS -> gain {gain:+.1f} dB -> {SFX_OUT / (job.name + '.wav')}")
 
     if not args.keep_raw and not args.skip_render:
         # keep raw renders in WORK/raw for inspection; only remove work RPPs on full builds
