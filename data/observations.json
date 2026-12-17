@@ -1,0 +1,27 @@
+[
+  {"id":"obs_wind_1","name":"First Wind","desc":"Wind the Orrery 10 times.","icon":"hand","metric":"total_winds","target":10,"reward":2,"repeatable":false},
+  {"id":"obs_wind_2","name":"Steady Hand","desc":"Wind the Orrery 100 times.","icon":"bolt","metric":"total_winds","target":100,"reward":3,"repeatable":false},
+  {"id":"obs_well_1","name":"A Small Cistern","desc":"Own 5 Aether Wells.","icon":"well","metric":"gen_well","target":5,"reward":2,"repeatable":false},
+  {"id":"obs_well_2","name":"Well Watcher","desc":"Own 25 Aether Wells.","icon":"well","metric":"gen_well","target":25,"reward":4,"repeatable":false},
+  {"id":"obs_gear_1","name":"First Gear","desc":"Own a Gearmill.","icon":"gear","metric":"gen_gearmill","target":1,"reward":3,"repeatable":false},
+  {"id":"obs_gear_2","name":"Millwright","desc":"Own 10 Gearmills.","icon":"gearmill","metric":"gen_gearmill","target":10,"reward":4,"repeatable":false},
+  {"id":"obs_any_10","name":"A Working Collection","desc":"Own 10 of any single generator.","icon":"orrery","metric":"max_gen_owned","target":10,"reward":3,"repeatable":false},
+  {"id":"obs_aether_1","name":"First Thousand","desc":"Earn 1,000 Aether in total.","icon":"spark","metric":"total_aether","target":1000,"reward":2,"repeatable":false},
+  {"id":"obs_aether_2","name":"A Hundred Thousand","desc":"Earn 100,000 Aether in total.","icon":"crystal","metric":"total_aether","target":100000,"reward":3,"repeatable":false},
+  {"id":"obs_aether_3","name":"Ten Million","desc":"Earn 10,000,000 Aether in total.","icon":"star","metric":"total_aether","target":10000000,"reward":5,"repeatable":false},
+  {"id":"obs_tree_1","name":"A Studious Beginning","desc":"Invest 5 ranks in the Orrery Tree.","icon":"book","metric":"tree_ranks","target":5,"reward":3,"repeatable":false},
+  {"id":"obs_lens_1","name":"Glass and Stars","desc":"Own 5 Astral Lenses.","icon":"lens","metric":"gen_lens","target":5,"reward":5,"repeatable":false},
+  {"id":"obs_kiln_1","name":"Fire Tender","desc":"Own 5 Star Kilns.","icon":"kiln","metric":"gen_kiln","target":5,"reward":6,"repeatable":false},
+  {"id":"obs_cap_1","name":"A Named Destination","desc":"Complete any branch capstone.","icon":"key","metric":"capstones","target":1,"reward":8,"repeatable":false},
+  {"id":"obs_ascend_1","name":"Crossing the Meridian","desc":"Ascend once.","icon":"infinity","metric":"ascension_level","target":1,"reward":6,"repeatable":false},
+  {"id":"obs_comet_1","name":"Catch a Falling Star","desc":"Catch 3 Starfall Comets.","icon":"comet","metric":"comets","target":3,"reward":4,"repeatable":false},
+  {"id":"obs_doctrine_1","name":"The Harder Road","desc":"Carry 4 or more Weight of active Doctrines.","icon":"shield","metric":"doctrine_weight","target":4,"reward":6,"repeatable":false},
+  {"id":"obs_attune_1","name":"Touched by Stardust","desc":"Buy 5 Attunement ranks.","icon":"star","metric":"attunement_ranks","target":5,"reward":6,"repeatable":false},
+
+  {"id":"rep_wind","name":"The Endless Cadence","desc":"Wind the Orrery {target} times in total.","icon":"bolt","metric":"total_winds","base_target":50,"target_growth":1.6,"reward":2,"reward_growth":1.22,"repeatable":true},
+  {"id":"rep_buy","name":"The Endless Foundry","desc":"Purchase {target} generators in total.","icon":"gear","metric":"generators_bought","base_target":25,"target_growth":1.5,"reward":2,"reward_growth":1.22,"repeatable":true},
+  {"id":"rep_aether","name":"The Endless River","desc":"Earn {target} Aether in total.","icon":"wave","metric":"total_aether","base_target":25000,"target_growth":1.5,"reward":3,"reward_growth":1.25,"repeatable":true},
+  {"id":"rep_insight","name":"The Endless Question","desc":"Earn {target} Insight in total.","icon":"book","metric":"insight_earned","base_target":25,"target_growth":1.6,"reward":2,"reward_growth":1.20,"repeatable":true},
+  {"id":"rep_comet","name":"The Endless Sky","desc":"Catch {target} Starfall Comets in total.","icon":"comet","metric":"comets","base_target":5,"target_growth":1.5,"reward":3,"reward_growth":1.25,"repeatable":true},
+  {"id":"rep_tree","name":"The Endless Labyrinth","desc":"Invest {target} ranks in the Orrery Tree.","icon":"orrery","metric":"tree_ranks","base_target":10,"target_growth":1.8,"reward":3,"reward_growth":1.25,"repeatable":true}
+]

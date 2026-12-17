@@ -1,0 +1,137 @@
+[
+ {
+  "id": "att_furnace",
+  "name": "Starlit Furnace",
+  "icon": "sun",
+  "max_rank": 6,
+  "base_cost": 2,
+  "desc": "+15% Aether production per rank.",
+  "lore": "A furnace that burns starlight and pays you in light.",
+  "effects": [
+   {
+    "stat": "prod_add",
+    "value": 0.15
+   }
+  ]
+ },
+ {
+  "id": "att_mind",
+  "name": "Kindled Mind",
+  "icon": "book",
+  "max_rank": 6,
+  "base_cost": 2,
+  "desc": "+12% Insight from all sources per rank.",
+  "lore": "Every Stardust carries a memory of the sky.",
+  "effects": [
+   {
+    "stat": "insight_gain_add",
+    "value": 0.12
+   }
+  ]
+ },
+ {
+  "id": "att_pockets",
+  "name": "Deep Pockets",
+  "icon": "cart",
+  "max_rank": 5,
+  "base_cost": 2,
+  "desc": "Generators cost 2% less per rank.",
+  "lore": "The stars are heavy, but they fit.",
+  "effects": [
+   {
+    "stat": "cost_down",
+    "value": 0.02
+   }
+  ]
+ },
+ {
+  "id": "att_fingers",
+  "name": "Swift Fingers",
+  "icon": "hand",
+  "max_rank": 5,
+  "base_cost": 2,
+  "desc": "+25% wind power per rank.",
+  "lore": "Confidence, ground fine and taken daily.",
+  "effects": [
+   {
+    "stat": "click_pct",
+    "value": 0.25
+   }
+  ]
+ },
+ {
+  "id": "att_longitude",
+  "name": "Longitude",
+  "icon": "clock",
+  "max_rank": 5,
+  "base_cost": 2,
+  "desc": "Offline progress cap +2 hours per rank.",
+  "lore": "The Orrery keeps your place in the heavens.",
+  "effects": [
+   {
+    "stat": "offline_cap_add",
+    "value": 2.0
+   }
+  ]
+ },
+ {
+  "id": "att_glass",
+  "name": "Comet Glass",
+  "icon": "comet",
+  "max_rank": 5,
+  "base_cost": 2,
+  "desc": "Starfall Comets grant +20% more per rank.",
+  "lore": "Hold a comet to the light and it holds you back.",
+  "effects": [
+   {
+    "stat": "comet_reward",
+    "value": 0.2
+   }
+  ]
+ },
+ {
+  "id": "att_prism",
+  "name": "Stardust Prism",
+  "icon": "star",
+  "max_rank": 5,
+  "base_cost": 3,
+  "desc": "Ascension grants +10% more Stardust per rank.",
+  "lore": "One falling star, split into seven colours and seven chances.",
+  "effects": [
+   {
+    "stat": "stardust_add",
+    "value": 0.1
+   }
+  ]
+ },
+ {
+  "id": "att_aether_res",
+  "name": "Aether Resonance",
+  "icon": "infinity",
+  "max_rank": -1,
+  "base_cost": 8,
+  "desc": "+4% Aether production per rank, with no upper rank.",
+  "lore": "A note that never stops sounding.",
+  "effects": [
+   {
+    "stat": "prod_add",
+    "value": 0.04
+   }
+  ]
+ },
+ {
+  "id": "att_insight_res",
+  "name": "Insight Resonance",
+  "icon": "infinity",
+  "max_rank": -1,
+  "base_cost": 12,
+  "desc": "+3% Insight from all sources per rank, with no upper rank.",
+  "lore": "The answer keeps getting larger.",
+  "effects": [
+   {
+    "stat": "insight_gain_add",
+    "value": 0.03
+   }
+  ]
+ }
+]

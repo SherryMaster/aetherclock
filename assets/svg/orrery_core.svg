@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+  <radialGradient id="core" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#ffffff"/><stop offset="16%" stop-color="#fff3cf"/>
+    <stop offset="36%" stop-color="#f6c66d" stop-opacity="0.95"/><stop offset="62%" stop-color="#e08b3a" stop-opacity="0.45"/>
+    <stop offset="100%" stop-color="#a4582a" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="coreHalo" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#a58bff" stop-opacity="0.5"/><stop offset="55%" stop-color="#6a4bd0" stop-opacity="0.14"/><stop offset="100%" stop-color="#6a4bd0" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<circle cx="512.0" cy="512.0" r="250" fill="url(#coreHalo)"/>
+<g fill="#f6d58d" fill-opacity="0.5">
+<polygon points="512.0,316.0 511.2,482.0 512.8,482.0"/>
+<polygon points="532.3,410.0 516.7,482.4 519.0,482.8"/>
+<polygon points="569.4,373.4 522.4,483.9 524.5,484.7"/>
+<polygon points="569.8,425.5 527.7,486.4 529.6,487.7"/>
+<polygon points="650.6,373.4 532.7,490.2 533.8,491.3"/>
+<polygon points="598.5,454.2 536.3,494.4 537.6,496.3"/>
+<polygon points="650.6,454.6 539.3,499.5 540.1,501.6"/>
+<polygon points="614.0,491.7 541.2,505.0 541.6,507.3"/>
+<polygon points="708.0,512.0 542.0,511.2 542.0,512.8"/>
+<polygon points="614.0,532.3 541.6,516.7 541.2,519.0"/>
+<polygon points="650.6,569.4 540.1,522.4 539.3,524.5"/>
+<polygon points="598.5,569.8 537.6,527.7 536.3,529.6"/>
+<polygon points="650.6,650.6 533.8,532.7 532.7,533.8"/>
+<polygon points="569.8,598.5 529.6,536.3 527.7,537.6"/>
+<polygon points="569.4,650.6 524.5,539.3 522.4,540.1"/>
+<polygon points="532.3,614.0 519.0,541.2 516.7,541.6"/>
+<polygon points="512.0,708.0 512.8,542.0 511.2,542.0"/>
+<polygon points="491.7,614.0 507.3,541.6 505.0,541.2"/>
+<polygon points="454.6,650.6 501.6,540.1 499.5,539.3"/>
+<polygon points="454.2,598.5 496.3,537.6 494.4,536.3"/>
+<polygon points="373.4,650.6 491.3,533.8 490.2,532.7"/>
+<polygon points="425.5,569.8 487.7,529.6 486.4,527.7"/>
+<polygon points="373.4,569.4 484.7,524.5 483.9,522.4"/>
+<polygon points="410.0,532.3 482.8,519.0 482.4,516.7"/>
+<polygon points="316.0,512.0 482.0,512.8 482.0,511.2"/>
+<polygon points="410.0,491.7 482.4,507.3 482.8,505.0"/>
+<polygon points="373.4,454.6 483.9,501.6 484.7,499.5"/>
+<polygon points="425.5,454.2 486.4,496.3 487.7,494.4"/>
+<polygon points="373.4,373.4 490.2,491.3 491.3,490.2"/>
+<polygon points="454.2,425.5 494.4,487.7 496.3,486.4"/>
+<polygon points="454.6,373.4 499.5,484.7 501.6,483.9"/>
+<polygon points="491.7,410.0 505.0,482.8 507.3,482.4"/>
+</g>
+<circle cx="512.0" cy="512.0" r="210" fill="url(#core)"/>
+<circle cx="512.0" cy="512.0" r="66" fill="none" stroke="#fff3cf" stroke-opacity="0.9" stroke-width="3"/>
+<circle cx="512.0" cy="512.0" r="84" fill="none" stroke="#f6c66d" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="3 10" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,1501 @@
+[
+ {
+  "id": "flow_well",
+  "name": "Kindled Well",
+  "branch": "flow",
+  "tier": 0,
+  "col": 0,
+  "icon": "well",
+  "max_rank": 5,
+  "base_cost": 1,
+  "cost_growth": 1.3,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "prod_add",
+    "value": 0.08
+   }
+  ],
+  "desc": "+8% Aether production per rank.",
+  "lore": "A little heat in the cistern goes a long way."
+ },
+ {
+  "id": "flow_polish",
+  "name": "Brass Polishing",
+  "branch": "flow",
+  "tier": 0,
+  "col": 1,
+  "icon": "spark",
+  "max_rank": 5,
+  "base_cost": 1,
+  "cost_growth": 1.3,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "gen_well",
+    "value": 0.12
+   }
+  ],
+  "desc": "Aether Wells produce +12% per rank.",
+  "lore": "A clean rim catches more light."
+ },
+ {
+  "id": "flow_prospect",
+  "name": "Prospector's Eye",
+  "branch": "flow",
+  "tier": 0,
+  "col": 2,
+  "icon": "eye",
+  "max_rank": 5,
+  "base_cost": 1,
+  "cost_growth": 1.3,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "gen_gearmill",
+    "value": 0.12
+   }
+  ],
+  "desc": "Gearmills produce +12% per rank.",
+  "lore": "Find the seam before you dig."
+ },
+ {
+  "id": "flow_thrift",
+  "name": "Thrifty Ledger",
+  "branch": "flow",
+  "tier": 0,
+  "col": 3,
+  "icon": "ledger",
+  "max_rank": 5,
+  "base_cost": 1,
+  "cost_growth": 1.3,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "cost_down",
+    "value": 0.02
+   }
+  ],
+  "desc": "All generators cost 2% less per rank.",
+  "lore": "A column of figures, balanced in gold ink."
+ },
+ {
+  "id": "flow_ley",
+  "name": "Ley Channels",
+  "branch": "flow",
+  "tier": 1,
+  "col": 0,
+  "icon": "wave",
+  "max_rank": 5,
+  "base_cost": 3,
+  "cost_growth": 1.4,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "prod_add",
+    "value": 0.15
+   }
+  ],
+  "desc": "+15% Aether production per rank.",
+  "lore": "Cut a channel and the sky will find it."
+ },
+ {
+  "id": "flow_abacus",
+  "name": "Glass Abacus",
+  "branch": "flow",
+  "tier": 1,
+  "col": 1,
+  "icon": "abacus",
+  "max_rank": 5,
+  "base_cost": 3,
+  "cost_growth": 1.4,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "gen_lens",
+    "value": 0.12
+   },
+   {
+    "stat": "gen_armillary",
+    "value": 0.12
+   }
+  ],
+  "desc": "Astral Lenses and Brass Armillaries produce +12% each per rank.",
+  "lore": "Every bead is a small world, counted."
+ },
+ {
+  "id": "flow_efficient",
+  "name": "Efficient Gearing",
+  "branch": "flow",
+  "tier": 1,
+  "col": 2,
+  "icon": "gear",
+  "max_rank": 4,
+  "base_cost": 4,
+  "cost_growth": 1.4,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "cost_down",
+    "value": 0.025
+   }
+  ],
+  "desc": "All generators cost 2.5% less per rank.",
+  "lore": "Less friction, more aether."
+ },
+ {
+  "id": "flow_reserve",
+  "name": "Aetheric Reserve",
+  "branch": "flow",
+  "tier": 1,
+  "col": 3,
+  "icon": "crystal",
+  "max_rank": 3,
+  "base_cost": 5,
+  "cost_growth": 1.45,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "prod_add",
+    "value": 0.12
+   }
+  ],
+  "desc": "+12% Aether production per rank.",
+  "lore": "A reservoir for the dry centuries."
+ },
+ {
+  "id": "flow_tidal",
+  "name": "Tidal Harmony",
+  "branch": "flow",
+  "tier": 2,
+  "col": 0,
+  "icon": "tidal",
+  "max_rank": 4,
+  "base_cost": 6,
+  "cost_growth": 1.45,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "gen_tidal",
+    "value": 0.2
+   },
+   {
+    "stat": "gen_kiln",
+    "value": 0.2
+   }
+  ],
+  "desc": "Tidal Regulators and Star Kilns produce +20% each per rank.",
+  "lore": "Let the moons keep time for you."
+ },
+ {
+  "id": "flow_draught",
+  "name": "Comet Draught",
+  "branch": "flow",
+  "tier": 2,
+  "col": 1,
+  "icon": "comet",
+  "max_rank": 4,
+  "base_cost": 6,
+  "cost_growth": 1.45,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "gen_loom",
+    "value": 0.2
+   },
+   {
+    "stat": "gen_bellows",
+    "value": 0.2
+   }
+  ],
+  "desc": "Comet Looms and Chrono Bellows produce +20% each per rank.",
+  "lore": "Bottled starlight, decanted slowly."
+ },
+ {
+  "id": "flow_found",
+  "name": "Deep Foundations",
+  "branch": "flow",
+  "tier": 2,
+  "col": 2,
+  "icon": "pillar",
+  "max_rank": 3,
+  "base_cost": 7,
+  "cost_growth": 1.45,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "prod_add",
+    "value": 0.2
+   }
+  ],
+  "desc": "+20% Aether production per rank.",
+  "lore": "Build beneath the tide line."
+ },
+ {
+  "id": "flow_press",
+  "name": "Singularity Temper",
+  "branch": "flow",
+  "tier": 2,
+  "col": 3,
+  "icon": "press",
+  "max_rank": 4,
+  "base_cost": 7,
+  "cost_growth": 1.45,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "gen_press",
+    "value": 0.2
+   },
+   {
+    "stat": "gen_eternal",
+    "value": 0.2
+   }
+  ],
+  "desc": "Singularity Presses and Eternal Orreries produce +20% each per rank.",
+  "lore": "Temper the press in the light it makes."
+ },
+ {
+  "id": "flow_cap",
+  "name": "The Everflow",
+  "branch": "flow",
+  "tier": 3,
+  "col": 1,
+  "icon": "infinity",
+  "max_rank": 1,
+  "base_cost": 22,
+  "cost_growth": 1.0,
+  "prereq": [
+   "flow_found"
+  ],
+  "capstone": true,
+  "effects": [
+   {
+    "stat": "insight_from_aps_pct",
+    "value": 0.005
+   },
+   {
+    "stat": "cost_down",
+    "value": 0.2
+   }
+  ],
+  "desc": "CAPSTONE \u2014 Generators cost 20% less and you gain Insight equal to 0.5% of your Aether/s every second.",
+  "lore": "The river stops being something you draw from. It begins to flow toward you."
+ },
+ {
+  "id": "flow_inf",
+  "name": "Aether Overflow",
+  "branch": "flow",
+  "tier": 3,
+  "col": 2,
+  "icon": "infinity",
+  "max_rank": -1,
+  "base_cost": 12,
+  "cost_growth": 1.36,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "prod_add",
+    "value": 0.01
+   }
+  ],
+  "desc": "+1% Aether production per rank, with no upper rank.",
+  "lore": "There is always one more drop in the sea."
+ },
+ {
+  "id": "gear_bearings",
+  "name": "Oiled Bearings",
+  "branch": "gear",
+  "tier": 0,
+  "col": 0,
+  "icon": "gear",
+  "max_rank": 5,
+  "base_cost": 1,
+  "cost_growth": 1.3,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "gen_gearmill",
+    "value": 0.12
+   },
+   {
+    "stat": "gen_tidal",
+    "value": 0.12
+   }
+  ],
+  "desc": "Gearmills and Tidal Regulators produce +12% each per rank.",
+  "lore": "The quietest machines last longest."
+ },
+ {
+  "id": "gear_arith",
+  "name": "Cog Arithmetic",
+  "branch": "gear",
+  "tier": 0,
+  "col": 1,
+  "icon": "abacus",
+  "max_rank": 5,
+  "base_cost": 1,
+  "cost_growth": 1.3,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "prod_add",
+    "value": 0.08
+   }
+  ],
+  "desc": "+8% Aether production per rank.",
+  "lore": "Every tooth is a number. Multiply."
+ },
+ {
+  "id": "gear_hand",
+  "name": "Apprentice's Hand",
+  "branch": "gear",
+  "tier": 0,
+  "col": 2,
+  "icon": "hand",
+  "max_rank": 5,
+  "base_cost": 1,
+  "cost_growth": 1.3,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "click_pct",
+    "value": 0.15
+   }
+  ],
+  "desc": "+15% wind power per rank.",
+  "lore": "Steady hands, quicker than they look."
+ },
+ {
+  "id": "gear_salvage",
+  "name": "Salvage Gears",
+  "branch": "gear",
+  "tier": 0,
+  "col": 3,
+  "icon": "tools",
+  "max_rank": 5,
+  "base_cost": 1,
+  "cost_growth": 1.3,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "cost_down",
+    "value": 0.02
+   }
+  ],
+  "desc": "All generators cost 2% less per rank.",
+  "lore": "Nothing is ever truly broken."
+ },
+ {
+  "id": "gear_governor",
+  "name": "Overclocked Governor",
+  "branch": "gear",
+  "tier": 1,
+  "col": 0,
+  "icon": "gauge",
+  "max_rank": 5,
+  "base_cost": 3,
+  "cost_growth": 1.4,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "prod_add",
+    "value": 0.15
+   }
+  ],
+  "desc": "+15% Aether production per rank.",
+  "lore": "Set the limit. Then move it."
+ },
+ {
+  "id": "gear_tools",
+  "name": "Precision Tools",
+  "branch": "gear",
+  "tier": 1,
+  "col": 1,
+  "icon": "wrench",
+  "max_rank": 5,
+  "base_cost": 3,
+  "cost_growth": 1.4,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "gen_armillary",
+    "value": 0.15
+   },
+   {
+    "stat": "gen_kiln",
+    "value": 0.15
+   }
+  ],
+  "desc": "Brass Armillaries and Star Kilns produce +15% each per rank.",
+  "lore": "Measured twice. Built forever."
+ },
+ {
+  "id": "gear_bulk",
+  "name": "Bulk Discount",
+  "branch": "gear",
+  "tier": 1,
+  "col": 2,
+  "icon": "cart",
+  "max_rank": 4,
+  "base_cost": 4,
+  "cost_growth": 1.4,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "cost_down",
+    "value": 0.025
+   }
+  ],
+  "desc": "All generators cost 2.5% less per rank.",
+  "lore": "Buy the whole foundry."
+ },
+ {
+  "id": "gear_winding",
+  "name": "Spring Winding",
+  "branch": "gear",
+  "tier": 1,
+  "col": 3,
+  "icon": "spring",
+  "max_rank": 5,
+  "base_cost": 3,
+  "cost_growth": 1.4,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "click_pct",
+    "value": 0.2
+   }
+  ],
+  "desc": "+20% wind power per rank.",
+  "lore": "Store the force. Release it cleanly."
+ },
+ {
+  "id": "gear_flywheel",
+  "name": "Momentum Flywheel",
+  "branch": "gear",
+  "tier": 2,
+  "col": 0,
+  "icon": "flywheel",
+  "max_rank": 4,
+  "base_cost": 6,
+  "cost_growth": 1.45,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "momentum_effect",
+    "value": 0.12
+   }
+  ],
+  "desc": "Momentum grants +12% more wind power per rank.",
+  "lore": "It remembers every push."
+ },
+ {
+  "id": "gear_assembly",
+  "name": "Stellar Assembly",
+  "branch": "gear",
+  "tier": 2,
+  "col": 1,
+  "icon": "armillary",
+  "max_rank": 4,
+  "base_cost": 6,
+  "cost_growth": 1.45,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "gen_loom",
+    "value": 0.15
+   },
+   {
+    "stat": "gen_bellows",
+    "value": 0.15
+   }
+  ],
+  "desc": "Comet Looms and Chrono Bellows produce +15% each per rank.",
+  "lore": "Line up the heavens, then tighten the bolts."
+ },
+ {
+  "id": "gear_counter",
+  "name": "Counterweight",
+  "branch": "gear",
+  "tier": 2,
+  "col": 2,
+  "icon": "weight",
+  "max_rank": 4,
+  "base_cost": 6,
+  "cost_growth": 1.45,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "prod_add",
+    "value": 0.06
+   }
+  ],
+  "desc": "+6% Aether production per rank.",
+  "lore": "What goes up must be made useful."
+ },
+ {
+  "id": "gear_singular",
+  "name": "Singularity Gearing",
+  "branch": "gear",
+  "tier": 2,
+  "col": 3,
+  "icon": "press",
+  "max_rank": 4,
+  "base_cost": 7,
+  "cost_growth": 1.45,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "gen_press",
+    "value": 0.15
+   },
+   {
+    "stat": "gen_eternal",
+    "value": 0.15
+   }
+  ],
+  "desc": "Singularity Presses and Eternal Orreries produce +15% each per rank.",
+  "lore": "Gears within gears within light."
+ },
+ {
+  "id": "gear_cap",
+  "name": "Perpetual Motion",
+  "branch": "gear",
+  "tier": 3,
+  "col": 1,
+  "icon": "loop",
+  "max_rank": 1,
+  "base_cost": 22,
+  "cost_growth": 1.0,
+  "prereq": [
+   "gear_counter"
+  ],
+  "capstone": true,
+  "effects": [
+   {
+    "stat": "autobuy_fast",
+    "value": 1
+   },
+   {
+    "stat": "auto_active_prod",
+    "value": 0.03
+   }
+  ],
+  "desc": "CAPSTONE \u2014 Auto-buy runs twice as fast, and each generator with Auto-Buy enabled grants +3% Aether production (max +30%).",
+  "lore": "The machine no longer needs a keeper. It keeps you."
+ },
+ {
+  "id": "gear_inf",
+  "name": "Tireless Gears",
+  "branch": "gear",
+  "tier": 3,
+  "col": 2,
+  "icon": "infinity",
+  "max_rank": -1,
+  "base_cost": 13,
+  "cost_growth": 1.38,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "prod_add",
+    "value": 0.015
+   }
+  ],
+  "desc": "+1.5% Aether production per rank, with no upper rank.",
+  "lore": "Wear is a word for machines that stop."
+ },
+ {
+  "id": "astral_reader",
+  "name": "Star Reader",
+  "branch": "astral",
+  "tier": 0,
+  "col": 0,
+  "icon": "book",
+  "max_rank": 5,
+  "base_cost": 1,
+  "cost_growth": 1.3,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "insight_gain_add",
+    "value": 0.08
+   }
+  ],
+  "desc": "+8% Insight from all sources per rank.",
+  "lore": "The first lesson is to look up."
+ },
+ {
+  "id": "astral_eye",
+  "name": "Keen Eye",
+  "branch": "astral",
+  "tier": 0,
+  "col": 1,
+  "icon": "eye",
+  "max_rank": 5,
+  "base_cost": 1,
+  "cost_growth": 1.3,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "crit_chance",
+    "value": 0.03
+   }
+  ],
+  "desc": "+3% critical wind chance per rank.",
+  "lore": "Notice the moment before it happens."
+ },
+ {
+  "id": "astral_chaser",
+  "name": "Comet Chaser",
+  "branch": "astral",
+  "tier": 0,
+  "col": 2,
+  "icon": "comet",
+  "max_rank": 5,
+  "base_cost": 1,
+  "cost_growth": 1.3,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "comet_reward",
+    "value": 0.1
+   }
+  ],
+  "desc": "Starfall Comets grant +10% more per rank.",
+  "lore": "Run toward the light. It is already coming."
+ },
+ {
+  "id": "astral_study",
+  "name": "Quiet Study",
+  "branch": "astral",
+  "tier": 0,
+  "col": 3,
+  "icon": "star",
+  "max_rank": 5,
+  "base_cost": 1,
+  "cost_growth": 1.3,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "insight_trickle",
+    "value": 0.002
+   }
+  ],
+  "desc": "Gain +0.002 Insight per second per rank.",
+  "lore": "Silence is a kind of instrument."
+ },
+ {
+  "id": "astral_focus",
+  "name": "Deep Focus",
+  "branch": "astral",
+  "tier": 1,
+  "col": 0,
+  "icon": "eye",
+  "max_rank": 5,
+  "base_cost": 3,
+  "cost_growth": 1.4,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "crit_mult_add",
+    "value": 0.5
+   }
+  ],
+  "desc": "Critical winds deal +0.5\u00d7 more per rank.",
+  "lore": "The lens sharpens where the gaze rests."
+ },
+ {
+  "id": "astral_sky",
+  "name": "Annotated Skies",
+  "branch": "astral",
+  "tier": 1,
+  "col": 1,
+  "icon": "book",
+  "max_rank": 5,
+  "base_cost": 3,
+  "cost_growth": 1.4,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "insight_gain_add",
+    "value": 0.12
+   }
+  ],
+  "desc": "+12% Insight from all sources per rank.",
+  "lore": "Every star gets a name and a footnote."
+ },
+ {
+  "id": "astral_catch",
+  "name": "Catch a Falling Star",
+  "branch": "astral",
+  "tier": 1,
+  "col": 2,
+  "icon": "comet",
+  "max_rank": 4,
+  "base_cost": 4,
+  "cost_growth": 1.4,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "event_duration",
+    "value": 0.1
+   }
+  ],
+  "desc": "Celestial Alignments and Comets last +10% longer per rank.",
+  "lore": "Cup your hands. Believe."
+ },
+ {
+  "id": "astral_ledger",
+  "name": "Astral Ledger",
+  "branch": "astral",
+  "tier": 1,
+  "col": 3,
+  "icon": "ledger",
+  "max_rank": 5,
+  "base_cost": 3,
+  "cost_growth": 1.4,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "insight_trickle",
+    "value": 0.004
+   }
+  ],
+  "desc": "Gain +0.004 Insight per second per rank.",
+  "lore": "What is written in light is not forgotten."
+ },
+ {
+  "id": "astral_fate",
+  "name": "Fate's Favor",
+  "branch": "astral",
+  "tier": 2,
+  "col": 0,
+  "icon": "star",
+  "max_rank": 4,
+  "base_cost": 6,
+  "cost_growth": 1.45,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "crit_chance",
+    "value": 0.04
+   }
+  ],
+  "desc": "+4% critical wind chance per rank.",
+  "lore": "Luck is a habit of the attentive."
+ },
+ {
+  "id": "astral_map",
+  "name": "Constellation Map",
+  "branch": "astral",
+  "tier": 2,
+  "col": 1,
+  "icon": "orrery",
+  "max_rank": 3,
+  "base_cost": 7,
+  "cost_growth": 1.45,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "insight_gain_add",
+    "value": 0.2
+   }
+  ],
+  "desc": "+20% Insight from all sources per rank.",
+  "lore": "Join the dots and a larger shape appears."
+ },
+ {
+  "id": "astral_ephem",
+  "name": "Ephemeris",
+  "branch": "astral",
+  "tier": 2,
+  "col": 2,
+  "icon": "clock",
+  "max_rank": 4,
+  "base_cost": 6,
+  "cost_growth": 1.45,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "obs_insight_add",
+    "value": 0.25
+   }
+  ],
+  "desc": "Observations grant +25% more Insight per rank.",
+  "lore": "A table of everything the sky intends to do."
+ },
+ {
+  "id": "astral_bounty",
+  "name": "Starfall Bounty",
+  "branch": "astral",
+  "tier": 2,
+  "col": 3,
+  "icon": "comet",
+  "max_rank": 4,
+  "base_cost": 6,
+  "cost_growth": 1.45,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "comet_reward",
+    "value": 0.25
+   }
+  ],
+  "desc": "Starfall Comets grant +25% more per rank.",
+  "lore": "The sky pays its debts in fire."
+ },
+ {
+  "id": "astral_cap",
+  "name": "The Open Eye",
+  "branch": "astral",
+  "tier": 3,
+  "col": 1,
+  "icon": "infinity",
+  "max_rank": 1,
+  "base_cost": 22,
+  "cost_growth": 1.0,
+  "prereq": [
+   "astral_map"
+  ],
+  "capstone": true,
+  "effects": [
+   {
+    "stat": "auto_claim",
+    "value": 1
+   },
+   {
+    "stat": "insight_gain_add",
+    "value": 0.5
+   },
+   {
+    "stat": "insight_trickle",
+    "value": 0.01
+   }
+  ],
+  "desc": "CAPSTONE \u2014 Auto-claims completed Observations, grants +50% Insight and +0.01 Insight per second.",
+  "lore": "You stop watching the sky. You become part of its watching."
+ },
+ {
+  "id": "astral_inf",
+  "name": "Farsight",
+  "branch": "astral",
+  "tier": 3,
+  "col": 2,
+  "icon": "infinity",
+  "max_rank": -1,
+  "base_cost": 14,
+  "cost_growth": 1.4,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "insight_gain_add",
+    "value": 0.02
+   }
+  ],
+  "desc": "+2% Insight from all sources per rank, with no upper rank.",
+  "lore": "The horizon keeps moving, so you keep looking."
+ },
+ {
+  "id": "chrono_hour",
+  "name": "Patient Hour",
+  "branch": "chrono",
+  "tier": 0,
+  "col": 0,
+  "icon": "hourglass",
+  "max_rank": 5,
+  "base_cost": 1,
+  "cost_growth": 1.3,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "offline_eff_add",
+    "value": 0.05
+   }
+  ],
+  "desc": "Offline production efficiency +5 percentage points per rank.",
+  "lore": "The Orrery keeps turning while you sleep."
+ },
+ {
+  "id": "chrono_watch",
+  "name": "Long Watch",
+  "branch": "chrono",
+  "tier": 0,
+  "col": 1,
+  "icon": "clock",
+  "max_rank": 5,
+  "base_cost": 1,
+  "cost_growth": 1.3,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "offline_cap_add",
+    "value": 2.0
+   }
+  ],
+  "desc": "Offline progress cap +2 hours per rank.",
+  "lore": "Night is only a longer look."
+ },
+ {
+  "id": "chrono_epoch",
+  "name": "Epoch Sense",
+  "branch": "chrono",
+  "tier": 0,
+  "col": 2,
+  "icon": "flag",
+  "max_rank": 5,
+  "base_cost": 1,
+  "cost_growth": 1.3,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "stardust_add",
+    "value": 0.08
+   }
+  ],
+  "desc": "Ascension grants +8% more Stardust per rank.",
+  "lore": "Know when a cycle is ripe."
+ },
+ {
+  "id": "chrono_pendulum",
+  "name": "Steady Pendulum",
+  "branch": "chrono",
+  "tier": 0,
+  "col": 3,
+  "icon": "loop",
+  "max_rank": 5,
+  "base_cost": 1,
+  "cost_growth": 1.3,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "prod_add",
+    "value": 0.08
+   }
+  ],
+  "desc": "+8% Aether production per rank.",
+  "lore": "Even the heavens need a rhythm."
+ },
+ {
+  "id": "chrono_night",
+  "name": "Folded Night",
+  "branch": "chrono",
+  "tier": 1,
+  "col": 0,
+  "icon": "moon",
+  "max_rank": 5,
+  "base_cost": 3,
+  "cost_growth": 1.4,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "offline_eff_add",
+    "value": 0.06
+   }
+  ],
+  "desc": "Offline production efficiency +6 percentage points per rank.",
+  "lore": "Eight hours in a pocket."
+ },
+ {
+  "id": "chrono_moments",
+  "name": "Preserved Moments",
+  "branch": "chrono",
+  "tier": 1,
+  "col": 1,
+  "icon": "hourglass",
+  "max_rank": 4,
+  "base_cost": 4,
+  "cost_growth": 1.4,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "offline_cap_add",
+    "value": 3.0
+   }
+  ],
+  "desc": "Offline progress cap +3 hours per rank.",
+  "lore": "Nothing important is ever lost."
+ },
+ {
+  "id": "chrono_foresight",
+  "name": "Foresight",
+  "branch": "chrono",
+  "tier": 1,
+  "col": 2,
+  "icon": "eye",
+  "max_rank": 3,
+  "base_cost": 5,
+  "cost_growth": 1.45,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "ascend_req_down",
+    "value": 0.06
+   }
+  ],
+  "desc": "Ascension Aether requirement \u22126% per rank.",
+  "lore": "See the ending. Arrive early."
+ },
+ {
+  "id": "chrono_cycle",
+  "name": "Accelerated Cycle",
+  "branch": "chrono",
+  "tier": 1,
+  "col": 3,
+  "icon": "clock",
+  "max_rank": 5,
+  "base_cost": 3,
+  "cost_growth": 1.4,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "stardust_add",
+    "value": 0.12
+   }
+  ],
+  "desc": "Ascension grants +12% more Stardust per rank.",
+  "lore": "A shorter year, a richer harvest."
+ },
+ {
+  "id": "chrono_core",
+  "name": "Sandglass Core",
+  "branch": "chrono",
+  "tier": 2,
+  "col": 0,
+  "icon": "hourglass",
+  "max_rank": 4,
+  "base_cost": 6,
+  "cost_growth": 1.45,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "prod_add",
+    "value": 0.15
+   }
+  ],
+  "desc": "+15% Aether production per rank.",
+  "lore": "The grains fall upward when nobody watches."
+ },
+ {
+  "id": "chrono_div",
+  "name": "Temporal Dividend",
+  "branch": "chrono",
+  "tier": 2,
+  "col": 1,
+  "icon": "star",
+  "max_rank": 4,
+  "base_cost": 6,
+  "cost_growth": 1.45,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "stardust_add",
+    "value": 0.2
+   }
+  ],
+  "desc": "Ascension grants +20% more Stardust per rank.",
+  "lore": "Time pays interest to those who wait."
+ },
+ {
+  "id": "chrono_start",
+  "name": "Borrowed Hour",
+  "branch": "chrono",
+  "tier": 2,
+  "col": 2,
+  "icon": "key",
+  "max_rank": 3,
+  "base_cost": 6,
+  "cost_growth": 1.45,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "start_insight",
+    "value": 1.0
+   }
+  ],
+  "desc": "Begin each new cycle with +1 Insight per rank.",
+  "lore": "A small loan from your future self."
+ },
+ {
+  "id": "chrono_loom",
+  "name": "Loom of Years",
+  "branch": "chrono",
+  "tier": 2,
+  "col": 3,
+  "icon": "loom",
+  "max_rank": 4,
+  "base_cost": 7,
+  "cost_growth": 1.45,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "gen_loom",
+    "value": 0.12
+   },
+   {
+    "stat": "gen_bellows",
+    "value": 0.12
+   },
+   {
+    "stat": "gen_press",
+    "value": 0.12
+   },
+   {
+    "stat": "gen_eternal",
+    "value": 0.12
+   }
+  ],
+  "desc": "Comet Looms, Chrono Bellows, Singularity Presses and Eternal Orreries produce +12% each per rank.",
+  "lore": "Weave the years that have not arrived."
+ },
+ {
+  "id": "chrono_cap",
+  "name": "The Long Now",
+  "branch": "chrono",
+  "tier": 3,
+  "col": 1,
+  "icon": "infinity",
+  "max_rank": 1,
+  "base_cost": 22,
+  "cost_growth": 1.0,
+  "prereq": [
+   "chrono_div"
+  ],
+  "capstone": true,
+  "effects": [
+   {
+    "stat": "offline_eff_add",
+    "value": 0.5
+   },
+   {
+    "stat": "offline_cap_add",
+    "value": 24.0
+   },
+   {
+    "stat": "stardust_add",
+    "value": 0.25
+   }
+  ],
+  "desc": "CAPSTONE \u2014 Offline efficiency +50 percentage points, offline cap +24 hours, and Ascension grants +25% more Stardust.",
+  "lore": "Past, present and future are three rooms in the same house."
+ },
+ {
+  "id": "chrono_inf",
+  "name": "Eternal Return",
+  "branch": "chrono",
+  "tier": 3,
+  "col": 2,
+  "icon": "infinity",
+  "max_rank": -1,
+  "base_cost": 14,
+  "cost_growth": 1.42,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "prod_add",
+    "value": 0.012
+   },
+   {
+    "stat": "stardust_add",
+    "value": 0.012
+   }
+  ],
+  "desc": "+1.2% Aether production and +1.2% Stardust per rank, with no upper rank.",
+  "lore": "Every ending is a door left unlocked."
+ },
+ {
+  "id": "nova_spark",
+  "name": "Spark of Will",
+  "branch": "nova",
+  "tier": 0,
+  "col": 0,
+  "icon": "bolt",
+  "max_rank": 5,
+  "base_cost": 1,
+  "cost_growth": 1.3,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "click_pct",
+    "value": 0.15
+   }
+  ],
+  "desc": "+15% wind power per rank.",
+  "lore": "The instrument likes being touched."
+ },
+ {
+  "id": "nova_palm",
+  "name": "Resonant Palm",
+  "branch": "nova",
+  "tier": 0,
+  "col": 1,
+  "icon": "hand",
+  "max_rank": 5,
+  "base_cost": 1,
+  "cost_growth": 1.3,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "click_from_aps_add",
+    "value": 0.02
+   }
+  ],
+  "desc": "Each wind also grants +2% of your Aether/s per rank.",
+  "lore": "Strike the bell and the whole sky rings."
+ },
+ {
+  "id": "nova_pulse",
+  "name": "Quickened Pulse",
+  "branch": "nova",
+  "tier": 0,
+  "col": 2,
+  "icon": "heart",
+  "max_rank": 5,
+  "base_cost": 1,
+  "cost_growth": 1.3,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "momentum_effect",
+    "value": 0.04
+   }
+  ],
+  "desc": "Momentum grants +4% more wind power per rank.",
+  "lore": "Faster. Again."
+ },
+ {
+  "id": "nova_rhythm",
+  "name": "Fevered Rhythm",
+  "branch": "nova",
+  "tier": 0,
+  "col": 3,
+  "icon": "echo",
+  "max_rank": 5,
+  "base_cost": 1,
+  "cost_growth": 1.3,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "click_pct",
+    "value": 0.1
+   },
+   {
+    "stat": "momentum_effect",
+    "value": 0.02
+   }
+  ],
+  "desc": "+10% wind power and +2% Momentum effect per rank.",
+  "lore": "One beat becomes two."
+ },
+ {
+  "id": "nova_flare",
+  "name": "Solar Flare",
+  "branch": "nova",
+  "tier": 1,
+  "col": 0,
+  "icon": "sun",
+  "max_rank": 5,
+  "base_cost": 3,
+  "cost_growth": 1.4,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "crit_chance",
+    "value": 0.04
+   }
+  ],
+  "desc": "+4% critical wind chance per rank.",
+  "lore": "A flare is only a star clearing its throat."
+ },
+ {
+  "id": "nova_cadence",
+  "name": "Hurricane Cadence",
+  "branch": "nova",
+  "tier": 1,
+  "col": 1,
+  "icon": "wave",
+  "max_rank": 5,
+  "base_cost": 3,
+  "cost_growth": 1.4,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "click_from_aps_add",
+    "value": 0.02
+   }
+  ],
+  "desc": "Each wind also grants +2% of your Aether/s per rank.",
+  "lore": "Clap in time and the storm answers."
+ },
+ {
+  "id": "nova_kindled",
+  "name": "Kindled Rhythm",
+  "branch": "nova",
+  "tier": 1,
+  "col": 2,
+  "icon": "flame",
+  "max_rank": 5,
+  "base_cost": 3,
+  "cost_growth": 1.4,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "momentum_effect",
+    "value": 0.08
+   }
+  ],
+  "desc": "Momentum grants +8% more wind power per rank.",
+  "lore": "Keep the spark alive between strikes."
+ },
+ {
+  "id": "nova_thunder",
+  "name": "Thunderclap",
+  "branch": "nova",
+  "tier": 1,
+  "col": 3,
+  "icon": "bolt",
+  "max_rank": 4,
+  "base_cost": 4,
+  "cost_growth": 1.4,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "crit_mult_add",
+    "value": 0.75
+   }
+  ],
+  "desc": "Critical winds deal +0.75\u00d7 more per rank.",
+  "lore": "The sky flinches first."
+ },
+ {
+  "id": "nova_super",
+  "name": "Supernova",
+  "branch": "nova",
+  "tier": 2,
+  "col": 0,
+  "icon": "boom",
+  "max_rank": 4,
+  "base_cost": 6,
+  "cost_growth": 1.45,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "click_pct",
+    "value": 0.35
+   }
+  ],
+  "desc": "+35% wind power per rank.",
+  "lore": "Go out brilliantly."
+ },
+ {
+  "id": "nova_echo",
+  "name": "Echoing Strike",
+  "branch": "nova",
+  "tier": 2,
+  "col": 1,
+  "icon": "echo",
+  "max_rank": 4,
+  "base_cost": 6,
+  "cost_growth": 1.45,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "echo_chance",
+    "value": 0.08
+   }
+  ],
+  "desc": "+8% chance per rank for a wind to echo at full power.",
+  "lore": "The second strike arrives before the first is heard."
+ },
+ {
+  "id": "nova_tidal",
+  "name": "Tidal Force",
+  "branch": "nova",
+  "tier": 2,
+  "col": 2,
+  "icon": "wave",
+  "max_rank": 4,
+  "base_cost": 6,
+  "cost_growth": 1.45,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "click_from_aps_add",
+    "value": 0.02
+   }
+  ],
+  "desc": "Each wind also grants +2% of your Aether/s per rank.",
+  "lore": "Push with the whole ocean behind you."
+ },
+ {
+  "id": "nova_starfire",
+  "name": "Starfire",
+  "branch": "nova",
+  "tier": 2,
+  "col": 3,
+  "icon": "flame",
+  "max_rank": 4,
+  "base_cost": 6,
+  "cost_growth": 1.45,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "prod_add",
+    "value": 0.1
+   }
+  ],
+  "desc": "+10% Aether production per rank.",
+  "lore": "The Orrery runs hot when you are near."
+ },
+ {
+  "id": "nova_cap",
+  "name": "Tempest Heart",
+  "branch": "nova",
+  "tier": 3,
+  "col": 1,
+  "icon": "infinity",
+  "max_rank": 1,
+  "base_cost": 22,
+  "cost_growth": 1.0,
+  "prereq": [
+   "nova_super"
+  ],
+  "capstone": true,
+  "effects": [
+   {
+    "stat": "auto_wind",
+    "value": 1
+   },
+   {
+    "stat": "click_pct",
+    "value": 1.0
+   }
+  ],
+  "desc": "CAPSTONE \u2014 Unlocks Auto-Wind (2.5 winds per second) and doubles wind power.",
+  "lore": "You no longer wind the Orrery. The storm inside it does."
+ },
+ {
+  "id": "nova_inf",
+  "name": "Restless Star",
+  "branch": "nova",
+  "tier": 3,
+  "col": 2,
+  "icon": "infinity",
+  "max_rank": -1,
+  "base_cost": 12,
+  "cost_growth": 1.36,
+  "prereq": [],
+  "effects": [
+   {
+    "stat": "click_pct",
+    "value": 0.02
+   },
+   {
+    "stat": "prod_add",
+    "value": 0.01
+   }
+  ],
+  "desc": "+2% wind power and +1% Aether production per rank, with no upper rank.",
+  "lore": "It will not sit still. Neither will you."
+ }
+]

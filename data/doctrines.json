@@ -1,0 +1,14 @@
+[
+  {"id":"doc_sluggish","name":"Sluggish Aether","icon":"wave","weight":1,"desc":"Aether production −25%.","flavor":"The river runs thick today.","mods":{"prod_mult":0.75}},
+  {"id":"doc_expensive","name":"Gilded Times","icon":"cart","weight":1,"desc":"Generator costs +25%.","flavor":"Everything costs a little more under a gold sky.","mods":{"cost_mult":1.25}},
+  {"id":"doc_weak","name":"Weak Wrists","icon":"hand","weight":1,"desc":"Wind power −50%.","flavor":"The Orrery feels heavier than it looks.","mods":{"click_mult":0.5}},
+  {"id":"doc_focus","name":"Fragile Focus","icon":"heart","weight":1,"desc":"Momentum effect −50%.","flavor":"Rhythm is harder to hold.","mods":{"momentum_mult":0.5}},
+  {"id":"doc_fog","name":"Fogged Lens","icon":"eye","weight":2,"desc":"Insight gains −30%.","flavor":"The sky is there, but softer.","mods":{"insight_mult":0.7}},
+  {"id":"doc_day","name":"Short Day","icon":"clock","weight":2,"desc":"Offline efficiency −20 percentage points.","flavor":"The night gives you less.","mods":{"offline_eff_flat":-0.20}},
+  {"id":"doc_restless","name":"Restless Stars","icon":"comet","weight":2,"desc":"Starfall Comets arrive 50% less often.","flavor":"They are shy when watched.","mods":{"comet_interval_mult":1.5}},
+  {"id":"doc_stern","name":"Stern Orrery","icon":"gauge","weight":2,"desc":"Aether production −15% and wind power −25%.","flavor":"The instrument demands respect.","mods":{"prod_mult":0.85,"click_mult":0.75}},
+  {"id":"doc_iron","name":"Iron Price","icon":"weight","weight":3,"desc":"Generator cost scaling worsens by +0.02.","flavor":"Every purchase makes the next one sigh.","mods":{"cost_scale_add":0.02}},
+  {"id":"doc_dim","name":"Diminishing Returns","icon":"moon","weight":3,"desc":"Aether production −40%.","flavor":"The light arrives tired.","mods":{"prod_mult":0.6}},
+  {"id":"doc_blind","name":"Blind Clock","icon":"hourglass","weight":3,"desc":"Celestial Alignments last 50% shorter.","flavor":"You keep missing the good part.","mods":{"event_duration_mult":0.5}},
+  {"id":"doc_ascetic","name":"Ascetic's Vow","icon":"shield","weight":4,"desc":"Auto-Buy and Auto-Wind are disabled while active.","flavor":"No hand but your own may turn the wheel.","mods":{"no_auto":1}}
+]

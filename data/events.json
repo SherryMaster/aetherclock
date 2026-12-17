@@ -1,0 +1,7 @@
+[
+  {"id":"event_alignment_comet","kind":"alignment","name":"Comet Shower","icon":"comet","color":"#ff9b6a","desc":"Wind power ×5.","effects":{"click_mult":5.0}},
+  {"id":"event_alignment_solar","kind":"alignment","name":"Solar Wind","icon":"sun","color":"#f4c45a","desc":"All Aether production ×2.5.","effects":{"prod_mult":2.5}},
+  {"id":"event_alignment_tidal","kind":"alignment","name":"Tidal Surge","icon":"wave","color":"#5fd6c8","desc":"Aether Wells and Gearmills produce ×4.","effects":{"spec_mult":{"well":4.0,"gearmill":4.0}}},
+  {"id":"event_alignment_hush","kind":"alignment","name":"Starlit Hush","icon":"star","color":"#a58bff","desc":"Insight gains ×2.","effects":{"insight_mult":2.0}},
+  {"id":"event_alignment_harmony","kind":"alignment","name":"Harmonic Convergence","icon":"orrery","color":"#ff7aa8","desc":"Production ×1.5, wind power ×1.5, critical chance +25%." ,"effects":{"prod_mult":1.5,"click_mult":1.5,"crit_add":0.25}}
+]

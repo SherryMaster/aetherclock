@@ -1,0 +1,62 @@
+[
+  {
+    "id": "well", "name": "Aether Well", "icon": "well", "tier": 1,
+    "desc": "A brass-rimmed cistern that draws raw aether from the sky.",
+    "lore": "The first engine every Clockkeeper learns to wind.",
+    "base_cost": 12, "base_rate": 0.6, "cost_scale": 1.13, "unlock_at": 0, "color": "#5fd6c8"
+  },
+  {
+    "id": "gearmill", "name": "Gearmill", "icon": "gearmill", "tier": 1,
+    "desc": "A self-turning mill that grinds starlight into steady aether.",
+    "lore": "Its teeth sing a low note when the Orrery leans close.",
+    "base_cost": 120, "base_rate": 5.5, "cost_scale": 1.14, "unlock_at": 100, "color": "#e6b35a"
+  },
+  {
+    "id": "lens", "name": "Astral Lens", "icon": "lens", "tier": 2,
+    "desc": "Focused glass that gathers distant nebulae into the reservoir.",
+    "lore": "Every lens is ground under a different constellation.",
+    "base_cost": 1400, "base_rate": 48, "cost_scale": 1.145, "unlock_at": 1200, "color": "#9a8cff"
+  },
+  {
+    "id": "armillary", "name": "Brass Armillary", "icon": "armillary", "tier": 2,
+    "desc": "A nested ring cathedral that spins whole worlds of aether.",
+    "lore": "Nine rings, each inscribed with a year that has not happened yet.",
+    "base_cost": 18000, "base_rate": 420, "cost_scale": 1.15, "unlock_at": 15000, "color": "#f0a35e"
+  },
+  {
+    "id": "tidal", "name": "Tidal Regulator", "icon": "tidal", "tier": 3,
+    "desc": "Channels the gravity of twin moons into rolling aether tides.",
+    "lore": "The tides do not rise or fall. They only turn.",
+    "base_cost": 240000, "base_rate": 3600, "cost_scale": 1.155, "unlock_at": 200000, "color": "#5ec8f2"
+  },
+  {
+    "id": "kiln", "name": "Star Kiln", "icon": "kiln", "tier": 3,
+    "desc": "A crucible that tempers dying stars into luminous aether.",
+    "lore": "The kiln is always warm. No one remembers lighting it.",
+    "base_cost": 3200000, "base_rate": 31000, "cost_scale": 1.16, "unlock_at": 2500000, "color": "#ffb347"
+  },
+  {
+    "id": "loom", "name": "Comet Loom", "icon": "loom", "tier": 4,
+    "desc": "Weaves the tails of passing comets into an endless silver thread.",
+    "lore": "Its shuttle is a splinter of the first comet.",
+    "base_cost": 45000000, "base_rate": 280000, "cost_scale": 1.165, "unlock_at": 35000000, "color": "#c89bff"
+  },
+  {
+    "id": "bellows", "name": "Chrono Bellows", "icon": "bellows", "tier": 4,
+    "desc": "Breathes on the embers of spent moments, reviving their aether.",
+    "lore": "Every breath borrows one second from tomorrow.",
+    "base_cost": 650000000, "base_rate": 2600000, "cost_scale": 1.17, "unlock_at": 500000000, "color": "#51d6e8"
+  },
+  {
+    "id": "press", "name": "Singularity Press", "icon": "press", "tier": 5,
+    "desc": "Compresses starlight past collapse and bottles the radiance.",
+    "lore": "The weight of a single page is approximately one sun.",
+    "base_cost": 9500000000, "base_rate": 26000000, "cost_scale": 1.175, "unlock_at": 7500000000, "color": "#ff7aa8"
+  },
+  {
+    "id": "eternal", "name": "Eternal Orrery", "icon": "eternal", "tier": 5,
+    "desc": "A perfect model of the heavens that turns forever and gives forever.",
+    "lore": "It is not a model. It is the original, seen from far away.",
+    "base_cost": 140000000000, "base_rate": 280000000, "cost_scale": 1.18, "unlock_at": 100000000000, "color": "#ffe08a"
+  }
+]

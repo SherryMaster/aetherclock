@@ -1,0 +1,8 @@
+[
+  {"id":"aeon_dawn","name":"Dawn Chorus","icon":"sun","max_rank":5,"base_cost":3,"cost_growth":1.55,"desc":"Begin each new cycle with 2 Aether Wells and 1 Gearmill per rank.","lore":"Every dawn starts with the same two bells and the same first gear.","effects":[{"stat":"special_dawn","value":1}]},
+  {"id":"aeon_engine","name":"Recursive Engine","icon":"infinity","max_rank":-1,"base_cost":5,"cost_growth":1.55,"desc":"+12% Aether production per rank, with no upper rank.","lore":"The machine that builds the machine that builds the machine.","effects":[{"stat":"prod_add","value":0.12}]},
+  {"id":"aeon_sight","name":"Second Sight","icon":"eye","max_rank":-1,"base_cost":8,"cost_growth":1.65,"desc":"+8% Insight from all sources per rank, with no upper rank.","lore":"See it once with your eyes. See it forever with this.","effects":[{"stat":"insight_gain_add","value":0.08}]},
+  {"id":"aeon_fate","name":"Gilded Fate","icon":"star","max_rank":-1,"base_cost":10,"cost_growth":1.60,"desc":"Ascension grants +8% more Stardust per rank, with no upper rank.","lore":"Destiny, gilded and compounding.","effects":[{"stat":"stardust_add","value":0.08}]},
+  {"id":"aeon_hours","name":"Folded Hours","icon":"hourglass","max_rank":5,"base_cost":4,"cost_growth":1.50,"desc":"Offline efficiency +8 percentage points and Starfall Comet rewards +10% per rank.","lore":"A day folded neatly into a pocket.","effects":[{"stat":"offline_eff_add","value":0.08},{"stat":"comet_reward","value":0.10}]},
+  {"id":"aeon_quick","name":"Quickening","icon":"bolt","max_rank":3,"base_cost":6,"cost_growth":1.80,"desc":"Auto-Wind winds the Orrery +1 extra time per second per rank.","lore":"The storm learns to keep time.","effects":[{"stat":"auto_wind_rate_add","value":1.0}]}
+]

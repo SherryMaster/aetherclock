@@ -1,0 +1,9 @@
+[
+  {"id":"guide_wind","title":"Wind the Orrery","text":"Press SPACE or tap the great Orrery to wind it. Every wind makes Aether.","cta":"Wind 5 times","metric":"winds_cycle","target":5,"screen":"orrery"},
+  {"id":"guide_buy","title":"Wake an Engine","text":"Spend Aether on an Aether Well. It will keep producing even when you stop clicking.","cta":"Buy an Aether Well","metric":"gen_well","target":1,"screen":"orrery"},
+  {"id":"guide_tree","title":"Open the Orrery Tree","text":"Insight buys permanent ranks in the Orrery Tree. Ranks in a branch unlock deeper tiers.","cta":"Visit the Upgrade Tree","metric":"visited_tree","target":1,"screen":"tree"},
+  {"id":"guide_invest","title":"Make a Choice","text":"Invest your first Insight. You can refund every point for free at any time, so experiment boldly.","cta":"Invest 1 tree rank","metric":"tree_ranks","target":1,"screen":"tree"},
+  {"id":"guide_obs","title":"Read the Sky","text":"Observations reward Insight for milestones. Claim one from the right-hand panel when it lights up.","cta":"Claim an Observation","metric":"observations_claimed","target":1,"screen":"orrery"},
+  {"id":"guide_auto","title":"Let the Machine Help","text":"Toggle AUTO on a generator to let it buy itself whenever you can afford it.","cta":"Enable Auto-Buy","metric":"auto_buy_count","target":1,"screen":"orrery"},
+  {"id":"guide_ascend","title":"Cross the Meridian","text":"When you have earned 1,000,000 Aether this cycle, Ascend. You will trade this cycle for Stardust and permanent power.","cta":"Ascend once","metric":"ascension_level","target":1,"screen":"orrery"}
+]

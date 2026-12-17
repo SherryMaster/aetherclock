@@ -1,0 +1,7 @@
+[
+  {"id":"flow","name":"Aether Flow","title":"The River of Light","icon":"flow","color":"#5FD6C8","dark":"#164A4A","tagline":"Multiply what the Orrery gives.","lore":"Where the celestial river bends, the patient Clockkeeper builds their mill."},
+  {"id":"gear","name":"Gearworks","title":"The Perpetual Engine","icon":"gear","color":"#F0A35E","dark":"#5A3016","tagline":"Make the machine run itself.","lore":"Every gear remembers the hand that first turned it. Then it learns to turn alone."},
+  {"id":"astral","name":"Astral Sight","title":"The Open Eye","icon":"astral","color":"#A58BFF","dark":"#32235F","tagline":"Turn observation into Insight.","lore":"The sky is not silent. It is only waiting for someone to read it closely."},
+  {"id":"chrono","name":"Chronomancy","title":"The Long Now","icon":"chrono","color":"#51D6E8","dark":"#143F4D","tagline":"Bend time, absence and return.","lore":"The Orrery does not measure time. It is the reason time has somewhere to go."},
+  {"id":"nova","name":"Nova Heart","title":"The Restless Star","icon":"nova","color":"#FF7AA8","dark":"#5C1F3B","tagline":"Make every touch a small sun.","lore":"At the centre of the instrument, something eager waits to be wound."}
+]
