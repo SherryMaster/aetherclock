@@ -13,6 +13,21 @@ and mobile export presets included.
 
 ---
 
+## Downloads
+
+Prebuilt binaries are attached to the **[v1.0.0 GitHub Release](https://github.com/SherryMaster/aetherclock/releases/tag/v1.0.0)**:
+
+| Build | Release asset |
+|---|---|
+| Linux x86_64 | `Aetherclock-linux-x86_64` (make executable, run) |
+| Windows x86_64 | `Aetherclock-windows-x86_64.exe` |
+| macOS universal | `Aetherclock-macos-universal.zip` (unsigned) |
+| Web (HTML5/WASM) | `Aetherclock-web.zip` (serve with any static server) |
+| Android (debug APK) | `Aetherclock-android-debug.apk` |
+| iOS (Xcode project) | `Aetherclock-ios-xcode.zip` |
+
+---
+
 ## Highlights
 
 - **Three prestige layers**: Ascension → Stardust & Attunements; Doctrines as
@@ -55,6 +70,9 @@ python3 -m http.server 8000
 > Audio starts after your first click or key press (browser autoplay policy).
 
 ### Desktop
+
+Local build outputs live in `builds/` (git-ignored). The same artifacts are
+attached to the [v1.0.0 release](https://github.com/SherryMaster/aetherclock/releases/tag/v1.0.0).
 
 | Platform | Artifact | Notes |
 |---|---|---|
